@@ -30,14 +30,13 @@ _This Repository for Assignment was created on 13 October 2021._
 ***
 
 ## Week 2 (Oct 24 - 30, 2021)
-* Read a Document titled [Less-than-Best Effort Service for Community Wireless Networks: Challenges at Three] Layer(http://ieeexplore.ieee.org/document/6814737/).
-* To get the idea for Topologies read the [IETF draft](https://datatracker.ietf.org/doc/html/draft-irtf-iccrg-tcpeval).
 * Updated the readme.md by adding necessary pseudo-code for receiver and sender side [[commit link (On 25 Oct)]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=keerti2001) and further typos corrections [[commit 27 Oct.]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=janubangalore).
 * Pushed [ns3 dev git repo](https://github.com/nsnam/ns-3-dev-git.git) in this git repository from local machine [[commit 29 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=Awanit512).
 * Read a [RFC6817](https://datatracker.ietf.org/doc/html/rfc6817).
+* Read a Document titled [Less-than-Best Effort Service for Community Wireless Networks: Challenges at Three] Layer(http://ieeexplore.ieee.org/document/6814737/).
+* To get the idea for Topologies read the [IETF draft](https://datatracker.ietf.org/doc/html/draft-irtf-iccrg-tcpeval).
 * Read other papers for WLAN Topologies which are following :
- > * [Exploration and evaluation of traditional TCP congestion control techniques]
-(https://www.researchgate.net/publication/257517254_Exploration_and_evaluation_of_traditional_TCP_congestion_control_techniques)
+ > * [Exploration and evaluation of traditional TCP congestion control techniques](https://www.researchgate.net/publication/257517254_Exploration_and_evaluation_of_traditional_TCP_congestion_control_techniques).
  > * [TCP-LP: Low-Priority Service via End-Point Congestion Control](https://ieeexplore.ieee.org/document/1677595).
  > * [Performance Evaluation of a Python Implementation of the New LEDBAT Congestion Control Algorithm](https://ieeexplore.ieee.org/document/5520827).
  > * [Design and Simulation of Wireless Sensor Network Topologies Using the ZigBee Standard](https://www.researchgate.net/publication/338478630_Design_and_Simulation_of_Wireless_Sensor_Network_Topologies_Using_the_ZigBee_Standard)
