@@ -14,17 +14,20 @@ standard TCP congestion control (as specified in RFC 5681) and to
 yield in the presence of competing flows, thus limiting interference
 with the network performance of competing flows.
 
-## Below are the list of commits and Progress Logs:
+# Below are the list of commits and Progress Logs:
 
-### The topic was assigned on 12 October 2021, 10:47 PM.
+_ The topic was assigned on 12 October 2021, 10:47 PM._
 
-### This Repository for Assignment was created on 13 October 2021.
+_ This Repository for Assignment was created on 13 October 2021._
 
+## Weakly Progress
 ## Week 1 (Oct 13 - 23, 2021)
 * Started working on [#3: Exhaustive evaluation of TCP LEDBAT in WiFi environments.](https://tools.ietf.org/html/rfc6817) as a part of course assignment
 * Completed setting up a github repository for this project and sent the replies to the respected contributors.
 * Created the readme.md file for the repsected work by populating it with shown entries as stated in assignment sheet. [[commit 13 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/f7e06e81be5e1152e9060e2615b087f7f4224866).
 
+
+***
 
 ## Week 2 (Oct 24 - 30, 2021)
 * Read a Document titled [Less-than-Best Effort Service for Community Wireless Networks: Challenges at Three] Layer(http://ieeexplore.ieee.org/document/6814737/).
@@ -33,9 +36,12 @@ with the network performance of competing flows.
 * Pushed [ns3 dev git repo](https://github.com/nsnam/ns-3-dev-git.git) in this git repository from local machine [[commit 29 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=Awanit512).
 * Read a [RFC6817](https://datatracker.ietf.org/doc/html/rfc6817).
 * Read other papers for WLAN Topologies which are following :
- > df
+ > [Exploration and evaluation of traditional TCP congestion control techniques](https://www.researchgate.net/publication/257517254_Exploration_and_evaluation_of_traditional_TCP_congestion_control_techniques)
+ > [Design and Simulation of Wireless Sensor Network Topologies Using the ZigBee Standard](https://www.researchgate.net/publication/338478630_Design_and_Simulation_of_Wireless_Sensor_Network_Topologies_Using_the_ZigBee_Standard)
+ > [Network Topology: 6 Network Topologies Explained & Compared](https://www.comparitech.com/net-admin/network-topologies-advantages-disadvantages/).
+ > [Wireless Topologies](https://www.emerson.com/documents/automation/training-wireless-topologies-en-41144.pdf)
+ 
 
 
 ***
 
-***
