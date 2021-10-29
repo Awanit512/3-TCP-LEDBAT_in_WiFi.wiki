@@ -31,7 +31,7 @@ _The repository for Assignment i.e [3-TCP-LEDBAT_in_WiFi](https://github.com/Awa
 
 ***
 
-## Week 2 (Oct 24 - 30, 2021)
+## Week 2 (Oct 24 - 31, 2021)
 * Updated the readme.md by adding necessary pseudo-code for receiver and sender side [[commit link (On 25 Oct)]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=keerti2001) and further typos corrections [[commit 27 Oct.]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=janubangalore).
 * Pushed [ns3 dev git repo](https://github.com/nsnam/ns-3-dev-git.git) in this git repository from local machine [[commit 29 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=Awanit512).
 * Read a [RFC6817](https://datatracker.ietf.org/doc/html/rfc6817).
