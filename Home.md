@@ -23,10 +23,10 @@ with the network performance of competing flows.
 ## Week 1 (Oct 13 - 23, 2021)
 * Started working on [#3: Exhaustive evaluation of TCP LEDBAT in WiFi environments.](https://tools.ietf.org/html/rfc6817) as a part of course assignment
 * Completed setting up a github repository for this project and sent the replies to the respected contributors.
-* Created the readme.md file for the repsected work by populating it with shown entries as stated in assignment sheet. [[commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/f7e06e81be5e1152e9060e2615b087f7f4224866).
+* Created the readme.md file for the repsected work by populating it with shown entries as stated in assignment sheet. [[commit 13 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/f7e06e81be5e1152e9060e2615b087f7f4224866).
 
 
 ## Week 2 (Oct 24 - 30, 2021)
-* Updated the readme.md by adding necessary pseudo-code for receiver and sender side [[commit link (On 25 Oct)]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=keerti2001) and further typos corrections [[commit link for 27 Oct.]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=janubangalore).
-* Pushed [ns3 dev git repo](https://github.com/nsnam/ns-3-dev-git.git) in this git repository from local machine [[commit link for 29 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=Awanit512).
+* Updated the readme.md by adding necessary pseudo-code for receiver and sender side [[commit link (On 25 Oct)]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=keerti2001) and further typos corrections [[commit 27 Oct.]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=janubangalore).
+* Pushed [ns3 dev git repo](https://github.com/nsnam/ns-3-dev-git.git) in this git repository from local machine [[commit 29 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=Awanit512).
  
