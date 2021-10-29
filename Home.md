@@ -13,6 +13,8 @@ standard TCP congestion control (as specified in RFC 5681) and to
 yield in the presence of competing flows, thus limiting interference
 with the network performance of competing flows.
 
+This project aims to evaluate the performance of LEDBAT in WiFi environments, including Gigabit WiFi, with and without Rate Adaptation.
+
 # Below is the list of commits and Progress Logs:
 
 _The topic was assigned on 12 October 2021, 10:47 PM._
