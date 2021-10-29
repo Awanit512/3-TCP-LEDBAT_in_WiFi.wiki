@@ -2,8 +2,7 @@
 
 # Assignment Topic : Exhaustive evaluation of TCP LEDBAT in WiFi environments.
 
-### Summary about LEDBAT (RFC 6817):
-Low Extra Delay Background Transport (LEDBAT) is an experimental
+_**Summary about LEDBAT (RFC 6817)**_: Low Extra Delay Background Transport (LEDBAT) is an experimental
 delay-based congestion control algorithm that seeks to utilize the
 available bandwidth on an end-to-end path while limiting the
 consequent increase in queueing delay on that path. LEDBAT uses
@@ -14,13 +13,14 @@ standard TCP congestion control (as specified in RFC 5681) and to
 yield in the presence of competing flows, thus limiting interference
 with the network performance of competing flows.
 
-# Below are the list of commits and Progress Logs:
+# Below is the list of commits and Progress Logs:
 
 _The topic was assigned on 12 October 2021, 10:47 PM._
 
 _This Repository for Assignment was created on 13 October 2021._
 
-## Weakly Progress
+# Weakly Progress
+
 ## Week 1 (Oct 13 - 23, 2021)
 * Started working on [#3: Exhaustive evaluation of TCP LEDBAT in WiFi environments.](https://tools.ietf.org/html/rfc6817) as a part of course assignment
 * Completed setting up a github repository for this project and sent the replies to the respected contributors.
