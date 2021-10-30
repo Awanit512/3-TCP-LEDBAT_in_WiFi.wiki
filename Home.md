@@ -21,7 +21,7 @@ _The topic was assigned on 12 October 2021, 10:47 PM._
 
 _The repository for Assignment i.e [3-TCP-LEDBAT_in_WiFi](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi)  was created on 13 October 2021._
 
-# Weakly Progress
+# Weekly Progress
 
 ## Week 1 (Oct 13 - 23, 2021)
 * Started working on [#3: Exhaustive evaluation of TCP LEDBAT in WiFi environments.](https://tools.ietf.org/html/rfc6817) as a part of course assignment
