@@ -37,7 +37,7 @@ _Here is the [README.md](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/
 * Updated the readme.md by adding necessary pseudo-code for receiver and sender side [[commit link (On 25 Oct)]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=keerti2001) and further typos corrections [[commit 27 Oct.]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=janubangalore).
 * Pushed [ns3 dev git repo](https://github.com/nsnam/ns-3-dev-git.git) in this git repository from local machine [[commit 29 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits?author=Awanit512).
 * Read a [RFC-6817](https://datatracker.ietf.org/doc/html/rfc6817) and walk-through the ns3 code for tcp-ledbat in source/ns3.x/src/internet/model/tcp-ledbat.{cc/h}.
-* Read a document titled [ Less-than-Best Effort Service for Community Wireless Networks: Challenges at Three ] Layer(http://ieeexplore.ieee.org/document/6814737/).
+* Read a document titled [Less-than-Best Effort Service for Community Wireless Networks: Challenges at Three Layer](http://ieeexplore.ieee.org/document/6814737/).
 * To get the idea for Topologies, read the [ IETF draft ](https://datatracker.ietf.org/doc/html/draft-irtf-iccrg-tcpeval).
 * Read the following papers for WLAN Topologies:
  > * [ Exploration and evaluation of traditional TCP congestion control techniques ]
