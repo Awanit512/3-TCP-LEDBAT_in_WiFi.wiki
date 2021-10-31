@@ -46,7 +46,7 @@ _Here is the [README.md](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/
  > * [Design and Simulation of Wireless Sensor Network Topologies Using the ZigBee Standard](https://www.researchgate.net/publication/338478630_Design_and_Simulation_of_Wireless_Sensor_Network_Topologies_Using_the_ZigBee_Standard)
  > * [Network Topology: 6 Network Topologies Explained & Compared](https://www.comparitech.com/net-admin/network-topologies-advantages-disadvantages/).
  > * [ Wireless Topologies ](https://www.emerson.com/documents/automation/training-wireless-topologies-en-41144.pdf)
-* Created A Design/Planning Readme to decide the goals and to track the milestones achieved [[commit On 29 and 30 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/85e5db3b0af108ab38d5970061c36035ed56d2cf) , [`planning_and_design_readme.md`](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/blob/exhaustive_evaluation_ledbat/scratch/TCP-Ledbat-Evualation/plannng_and%20_design_readme.md).
+* Created A Design/Planning Readme to decide the goals and to track the milestones achieved [[commit On 29 and 30 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/85e5db3b0af108ab38d5970061c36035ed56d2cf) , [`planning_and_design_readme.md`](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/blob/exhaustive_evaluation_ledbat/scratch/TCP-Ledbat-Evaluation/planning_and%20_design_readme.md).
 
 ***
 
