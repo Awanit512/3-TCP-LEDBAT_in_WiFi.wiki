@@ -26,7 +26,7 @@ _Here is the [README.md](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/
 # Weekly Progress
 
 ## Week 1 (Oct 13 - 23, 2021)
-* Started working on [#3: Exhaustive evaluation of TCP LEDBAT in WiFi environments.](https://tools.ietf.org/html/rfc6817) as a part of course assignment
+* Started working on [#3: Exhaustive evaluation of TCP LEDBAT in WiFi environments.](https://tools.ietf.org/html/rfc6817) which is the allocated topic.
 * Completed setting up a GitHub repository for this project and sent the replies to the respected contributors.
 * Created the [`Readme.md`](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/exhaustive_evaluation_ledbat#readme) file for the respected work by populating it with shown entries as stated in the assignment sheet. [[commit 13 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/f7e06e81be5e1152e9060e2615b087f7f4224866).
 
