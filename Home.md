@@ -21,7 +21,7 @@ _The topic was assigned on 12 October 2021, 10:47 PM._
 
 _The repository for Assignment i.e [3-TCP-LEDBAT_in_WiFi](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi)  was created on 13 October 2021._
 
-_Here is the [README.md](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/exhaustive_evaluation_ledbat#readme)` for the Assignment. in `<u>branch : exhaustive_evaluation_ledbat`.
+_Here is the [README.md](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/exhaustive_evaluation_ledbat#readme) for the Assignment in <b>branch</b> : `exhaustive_evaluation_ledbat`.
 
 # Weekly Progress
 
