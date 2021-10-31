@@ -40,8 +40,7 @@ _Here is the [README.md](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/
 * Read a document titled [Less-than-Best Effort Service for Community Wireless Networks: Challenges at Three Layer](http://ieeexplore.ieee.org/document/6814737/).
 * To get the idea for Topologies, read the [ IETF draft ](https://datatracker.ietf.org/doc/html/draft-irtf-iccrg-tcpeval).
 * Read the following papers for WLAN Topologies:
- > * [ Exploration and evaluation of traditional TCP congestion control techniques ]
-(https://www.researchgate.net/publication/257517254_Exploration_and_evaluation_of_traditional_TCP_congestion_control_techniques).
+ > * [Exploration and evaluation of traditional TCP congestion control techniques](https://www.researchgate.net/publication/257517254_Exploration_and_evaluation_of_traditional_TCP_congestion_control_techniques).
  > * [TCP-LP: Low-Priority Service via End-Point Congestion Control](https://ieeexplore.ieee.org/document/1677595).
  > * [Performance Evaluation of a Python Implementation of the New LEDBAT Congestion Control Algorithm](https://ieeexplore.ieee.org/document/5520827).
  > * [Design and Simulation of Wireless Sensor Network Topologies Using the ZigBee Standard](https://www.researchgate.net/publication/338478630_Design_and_Simulation_of_Wireless_Sensor_Network_Topologies_Using_the_ZigBee_Standard)
