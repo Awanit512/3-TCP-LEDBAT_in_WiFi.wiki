@@ -2,7 +2,7 @@
 
 # Assignment Topic: Exhaustive evaluation of TCP LEDBAT in WiFi environments.
 
-_**Summary about LEDBAT ([RFC 6817](https://datatracker.ietf.org/doc/html/rfc6817)**_: Low Extra Delay Background Transport (LEDBAT) is an experimental
+_**Summary about LEDBAT ([RFC 6817](https://datatracker.ietf.org/doc/html/rfc6817))**_: Low Extra Delay Background Transport (LEDBAT) is an experimental
 delay-based congestion control algorithm that seeks to utilize the
 available bandwidth on an end-to-end path while limiting the
 consequent increase in queueing delay on that path. LEDBAT uses
