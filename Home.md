@@ -11,7 +11,7 @@ flow itself induces in the network. LEDBAT is designed for use by
 background bulk-transfer applications to be no more aggressive than
 standard TCP congestion control (as specified in RFC 5681) and to
 yield in the presence of competing flows, thus limiting interference
-with the network performance of competing flows. LEDBAT is used by Apple for software updates and by BitTorrent for the majority of its transfers and by Microsoft SCCM software distribution points.LEDBAT was once estimated to carry 13-20% of Internet Traffic. 
+with the network performance of competing flows. LEDBAT is used by Apple for software updates and by BitTorrent for the majority of its transfers and by Microsoft SCCM software distribution points. LEDBAT was once estimated to carry 13-20% of Internet Traffic. 
 
 This project aims to evaluate the performance of LEDBAT in WiFi environments, including Gigabit WiFi, with and without Rate Adaptation.
 
