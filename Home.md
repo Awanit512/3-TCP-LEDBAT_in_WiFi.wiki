@@ -1,13 +1,13 @@
 # This is a wiki for Assignment #3 CS415 Wireless Networks.
 
-# Assignment Topic : Exhaustive evaluation of TCP LEDBAT in WiFi environments.
+# Assignment Topic: Exhaustive evaluation of TCP LEDBAT in WiFi environments.
 
 _**Summary about LEDBAT (RFC 6817)**_: Low Extra Delay Background Transport (LEDBAT) is an experimental
 delay-based congestion control algorithm that seeks to utilize the
 available bandwidth on an end-to-end path while limiting the
-consequent increase in queueing delay on that path. LEDBAT uses
+the consequent increase in queueing delay on that path. LEDBAT uses
 changes in one-way delay measurements to limit congestion that the
-flow itself induces in the network. LEDBAT is designed for use by
+the flow itself induces in the network. LEDBAT is designed for use by
 background bulk-transfer applications to be no more aggressive than
 standard TCP congestion control (as specified in RFC 5681) and to
 yield in the presence of competing flows, thus limiting interference
@@ -25,8 +25,8 @@ _The repository for Assignment i.e [3-TCP-LEDBAT_in_WiFi](https://github.com/Awa
 
 ## Week 1 (Oct 13 - 23, 2021)
 * Started working on [#3: Exhaustive evaluation of TCP LEDBAT in WiFi environments.](https://tools.ietf.org/html/rfc6817) as a part of course assignment
-* Completed setting up a github repository for this project and sent the replies to the respected contributors.
-* Created the [`Readme.md`](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/exhaustive_evaluation_ledbat#readme) file for the repsected work by populating it with shown entries as stated in assignment sheet. [[commit 13 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/f7e06e81be5e1152e9060e2615b087f7f4224866).
+* Completed setting up a GitHub repository for this project and sent the replies to the respected contributors.
+* Created the [`Readme.md`](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/exhaustive_evaluation_ledbat#readme) file for the respected work by populating it with shown entries as stated in the assignment sheet. [[commit 13 Oct]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/f7e06e81be5e1152e9060e2615b087f7f4224866).
 
 
 ***
