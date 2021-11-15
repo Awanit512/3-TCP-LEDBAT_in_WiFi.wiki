@@ -72,7 +72,7 @@ _Here is the [README.md](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/
 Started working on the required topology listed in  [`planning_and_design_readme.md`](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/blob/exhaustive_evaluation_ledbat/scratch/TCP-Ledbat-Evaluation/planning_and%20_design_readme.md).
 
  * Worked on 3rd Topology i.e Flexible WIreless P2P Dumbell Topology having dynamic number of nodes at left and right side of dumbell.
- * Allow the code example to capture pcap tracig,flow monitor depending on arguments given by user while running the code.
+ * Allow the code example to capture pcap tracig, flow monitor depending on arguments given by user while running the code.
  * Calculated throughput for all ledbat flows and generated the graph (GNU plots) for throughput  of all those flows as well as a graph having combined throughput of all the flows in single frame as well as added a animation file(xml) which can be visualised by use of NetAnim Tool.
 * Changed Error rate model ( tried for NIST Error Rate model and Yans Error Rate Model)/ delay parameters etc command line params and observed the results.
 * Changed Rate Adaptation Algorithm and as well as Wifi standard and observed the results. 
