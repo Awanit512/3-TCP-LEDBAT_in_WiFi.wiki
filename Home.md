@@ -50,4 +50,36 @@ _Here is the [README.md](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/
 
 ***
 
+## Week 3 (Nov 01 - 10, 2021)
+
+* Watched few tutorials on Youtube of ns3.
+  > * https://www.youtube.com/watch?v=SFdEvhxVpnI&list=PLkruFy_9uWi1v3kvhQQ90ad6IFGHDuCeR
+  > * https://www.youtube.com/watch?v=T8NwCPROYYA&list=PLRAV69dS1uWQEbcHnKbLldvzrjdOcOIdY
+* Studied the documentation for building wireless topology in ns3, develop understanding about wifiNetDevice thus understanding how to create models of 802.11-based infrastructure and adhoc networks by reading following : 
+  > * https://www.nsnam.org/docs/release/3.14/tutorial/singlehtml/index.html#building-a-wireless-network-topology
+  > * https://www.nsnam.org/docs/models/html/wifi-design.html
+  > * https://www.nsnam.org/docs/models/html/wifi-user.html
+* Thoroughly read following wireless examples present in ns3.x/examples/wireless/
+  > * wifi-ap.cc
+  > * wifi-adhoc.cc
+  > * wifi-tcp.cc
+  > * wifi-multirate.cc
+  > * wifi-simple-adhoc.cc
+  > * wifi-simple-adhoc-grid.cc
+
+## Week 4 (Nov 11 - 18, 2021)
+
+Started working on the required topology listed in  [`planning_and_design_readme.md`](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/blob/exhaustive_evaluation_ledbat/scratch/TCP-Ledbat-Evaluation/planning_and%20_design_readme.md).
+
+ * Worked on 3rd Topology i.e Flexible WIreless P2P Dumbell Topology having dynamic number of nodes at left and right side of dumbell.
+ * Allow the code example to capture pcap tracig,flow monitor depending on arguments given by user while running the code.
+ * Calculated throughput for all ledbat flows and generated the graph (GNU plots) for throughput  of all those flows as well as a graph having combined throughput of all the flows in single frame as well as added a animation file(xml) which can be visualised by use of NetAnim Tool.
+* Changed Error rate model ( tried for NIST Error Rate model and Yans Error Rate Model)/ delay parameters etc command line params and observed the results.
+* Changed Rate Adaptation Algorithm and as well as Wifi standard and observed the results. 
+* Changed the number of nodes at left and right (default 3 at both sides) side and observed the results. 
+* Finally pushed the code in this repo under <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under `exhaustive_evaluation_ledbat` branch, here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/d65ffebfa93c87f68cd3283b149a4d7866bc28f9).
+
+
+
+
 
