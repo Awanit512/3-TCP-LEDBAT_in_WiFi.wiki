@@ -83,9 +83,7 @@ Started working on the required topology listed in  [`planning_and_design_readme
   * Changed Error rate model ( tried for NIST Error Rate model and Yans Error Rate Model)/ delay parameters etc command line params and observed the results.
   * Changed Rate Adaptation Algorithm and as well as Wifi standard and observed the results. 
   * Changed the number of nodes at left and right (default 3 at both sides) side and observed the results. 
-  * Followed by this pushed the code in this repo under <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under 
-         `exhaustive_evaluation_ledbat` branch, here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/d65ffebfa93c87f68cd3283b149a4d7866bc28f9).
-  * Pushed new code `wifi-tcp-ledbat_flexible_dumbell.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under 
+  * Pushed the code `wifi-tcp-ledbat_flexible_dumbell.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under 
          `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/9328faf220cb1b078bad1c5893b2203aa6dc80f3#diff-cddf6e039b2afd3b49636e84cbe400821d3bb7b1ff24d3c21dfe906cc6dfdea8L88).
   * Pushed another code titled `ledbat-flexible-dumbell-multiflow.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under 
          `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/7cbacb917a34339a6a851f575e233ef8035d5e71) in this we allow multi-flow i.e we allow some STA (60% of total STA at left side of dumbell and 50% of STA at right side of dumbell) to have TcpNewReno Socket Type at L4 while rest has TcpLedbat Thus through graph we can analyse ledbbat performance and its throughput for a competitive case in wireless environments.
