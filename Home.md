@@ -75,13 +75,24 @@ This week we extended a little bit so, that we can have good knowledge on ns3 ne
 
 Started working on the required topology listed in  [`planning_and_design_readme.md`](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/blob/exhaustive_evaluation_ledbat/scratch/TCP-Ledbat-Evaluation/planning_and%20_design_readme.md).
 
- * Worked on 3rd Topology i.e Flexible WIreless P2P Dumbell Topology having dynamic number of nodes at left and right side of dumbell.
- * Allow the code example to capture pcap tracig, flow monitor depending on arguments given by user while running the code.
- * Calculated throughput for all ledbat flows and generated the graph (GNU plots) for throughput  of all those flows as well as a graph having combined throughput of all the flows in single frame as well as added a animation file(xml) which can be visualised by use of NetAnim Tool.
-* Changed Error rate model ( tried for NIST Error Rate model and Yans Error Rate Model)/ delay parameters etc command line params and observed the results.
-* Changed Rate Adaptation Algorithm and as well as Wifi standard and observed the results. 
-* Changed the number of nodes at left and right (default 3 at both sides) side and observed the results. 
-* Finally pushed the code in this repo under <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under `exhaustive_evaluation_ledbat` branch, here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/d65ffebfa93c87f68cd3283b149a4d7866bc28f9).
+ <b>Author - Awanit Ranjan (181CO161)</b>
+
+  * Worked on 3rd Topology i.e Flexible WIreless P2P Dumbell Topology having dynamic number of nodes at left and right side of dumbell.
+  * Allow the code example to capture pcap tracig, flow monitor depending on arguments given by user while running the code.
+  * Calculated throughput for all ledbat flows and generated the graph (GNU plots) for throughput  of all those flows as well as a graph having combined throughput of all the flows in single frame as well as added a animation file(xml) which can be visualised by use of NetAnim Tool.
+  * Changed Error rate model ( tried for NIST Error Rate model and Yans Error Rate Model)/ delay parameters etc command line params and observed the results.
+  * Changed Rate Adaptation Algorithm and as well as Wifi standard and observed the results. 
+  * Changed the number of nodes at left and right (default 3 at both sides) side and observed the results. 
+  * Followed by this pushed the code in this repo under <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under 
+         `exhaustive_evaluation_ledbat` branch, here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/d65ffebfa93c87f68cd3283b149a4d7866bc28f9).
+  * Pushed new code `wifi-tcp-ledbat_flexible_dumbell.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under 
+         `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/9328faf220cb1b078bad1c5893b2203aa6dc80f3#diff-cddf6e039b2afd3b49636e84cbe400821d3bb7b1ff24d3c21dfe906cc6dfdea8L88).
+  * Pushed another code titled `ledbat-flexible-dumbell-multiflow.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under 
+         `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/7cbacb917a34339a6a851f575e233ef8035d5e71) in this we allow multi-flow i.e we allow some STA (60% of total STA at left side of dumbell and 50% of STA at right side of dumbell) to have TcpNewReno Socket Type at L4 while rest has TcpLedbat Thus through graph we can analyse ledbbat performance and its throughput for a competitive case in wireless environments.
+  * Finally Uploaded/Pushed the Gnu Plots and `readme.md` obtained from experiment in <b>3-TCP-LEDBAT_in_WiFi/scratch//TCP-LEDBAT-Graphs-Traces/Flexible-Dumbell-Without-Multiflow/</b> under `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/c4839acea6aa89f34d1780f057c6997d39815704). (As from the folder name [Flexible-Dumbell-Without-Multiflow] we can inferred that in this folder the plots and other files do not have multiflow i.e flow of two different varients of TCP.) and also added 
+  * Also Uploaded/Pushed the Gnu Plots and `readme.md` obtained from experiment in <b>3-TCP-LEDBAT_in_WiFi/scratch//TCP-LEDBAT-Graphs-Traces/Flexible-Dumbell-Multiflow/</b> under `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/07467fdfd81ebf8e5b01c59a463b206de82a3efc). (As from the folder name [Flexible-Dumbell-Multiflow] we can inferred that in this folder the plots and other files do  have multiflow i.e flow of two different varients of TCP (TcpNewReno and TcpLedbat).) 
+   
+
 
 ***
 
