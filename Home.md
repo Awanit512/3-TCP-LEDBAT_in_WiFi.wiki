@@ -96,7 +96,14 @@ Started working on the required topology listed in  [`planning_and_design_readme
   * Example was successfully implemented and were able to capture the pcap tracing files and monitor the flow depending on the input arguments.
   * Animation file (.xml) is generated that can be visualized with the help of NetAnim tool.
   * Pushed the example code for the star topology `ledbat-star-topology.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/5dadc41a268d0cdd093eba23a785342fa95f1b1c).
+
+
+<b>Author - Keerti Chaudhary (181CO226)</b>
    
+  * Worked on the 2nd topology i.e.,Simple Dumbell Topology
+  * Example was successfully implemented and monitor the flow depending on the input arguments.
+  * Gnuplot files (.plt) are generated that can be used for visualizing.
+  * Pushed the example code for the star topology `ledbat-simple-dumbell-topology.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commits/exhaustive_evaluation_ledbat/scratch/TCP-Ledbat-Evaluation/ledbat-simple-dumbell-topology.cc).   
 
 
 ***
