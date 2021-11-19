@@ -93,7 +93,7 @@ Started working on the required topology listed in  [`planning_and_design_readme
 <b>Author - Yerramaddu Jahnavi (181CO260)</b>
    
   * Worked on the 4th topology i.e.,Star Topology
-  * Example was successfully in capturing the pcap tracing files and monitor the flow depending on the input arguments.
+  * Example was successfully implemented and were able to capture the pcap tracing files and monitor the flow depending on the input arguments.
   * Animation file (.xml) is generated that can be visualized with the help of NetAnim tool.
   * Pushed the example code for the star topology `ledbat-star-topology.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/5dadc41a268d0cdd093eba23a785342fa95f1b1c).
    
