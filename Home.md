@@ -15,6 +15,25 @@ with the network performance of competing flows. LEDBAT is used by Apple for sof
 
 This project aims to evaluate the performance of LEDBAT in WiFi environments, including Gigabit WiFi, with and without Rate Adaptation.
 
+***
+# Quick Pointers to References
+<p>
+ <table>
+   <tbody>
+<tr><td>Planning & Design Description Doc can be found here : <a href = "https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/blob/exhaustive_evaluation_ledbat/scratch/TCP-Ledbat-Evaluation/planning_and%20_design_readme.md"> planning_and_design_readme.md </a></td></tr>
+
+   <tr> <td> TCP-Ledbat-Evaluation contains example code which can be found <a href="https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/exhaustive_evaluation_ledbat/scratch/TCP-Ledbat-Evaluation"> here.</a></td> </tr> 
+
+   <tr> <td> TCP-Ledbat-Evaluation Graph/Traces can be found <a href="https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/tree/exhaustive_evaluation_ledbat/scratch/TCP-LEDBAT-Graphs-Traces"> here.</a></td> </tr> 
+   </tbody>
+</table>
+</p>
+
+
+
+
+
+***
 # Below is the list of commits and Progress Logs:
 
 _The topic was assigned on 12 October 2021, 10:47 PM._
@@ -137,6 +156,9 @@ Started working on the required topology listed in  [`planning_and_design_readme
   * The experiment are simulated for 28 seconds using the rate Adaptation Algorithm = "AARF".
  
 
+
+
+***
 
 
 
