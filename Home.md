@@ -138,11 +138,11 @@ Started working on the required topology listed in  [`planning_and_design_readme
   * Gnuplot files (.plt) are generated that can be used for visualizing here is the [[Commit link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/496daa930ccf32a0fa7efc8be71e70b1006fc778).
   * Pushed the example code for the WIFI -LAN -WIFI topology titled as `wifi-lan-wifi-ledbat.cc` in <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-Ledbat-Evaluation/</b> under `exhaustive_evaluation_ledbat` branch here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/a0fc792ba6c02f5bb8d05e96dd58d56ab7fa456d).  
   * Note : The experiment is performed thrice  and all this experments are simulated for same rate Adaption alogithm  = "AARF".
-    * First one without flow from  csma node and without presence of any otehr TCP Varient (other than TcpLedbat)
+    * First one without flow from  csma node and without presence of any other TCP Varient (other than TcpLedbat)
       * <b> `./waf --run "scratc/wifi-lan-wifi-ledbat --simulationTime=35"` </b>
-    * Second one without flow from  csma node and with presence of any other TCP Varient (other than TcpLedbat)    
+    * Second one without flow from  csma node and with presence of TCP Varient (TcpNewReno)    
       * <b>`./waf --run "scratc/wifi-lan-wifi-ledbat --simulationTime=35 --allowFlowFromCsmaNodes=true --allowFlowFromCsmaNodes=false"`</b>
-    * Third one with flow from  csma node and with presence of any otehr TCP Varient (other than TcpLedbat)   
+    * Third one with flow from  csma node and with presence of TCP Varient (TcpNewReno)   
       * <b>`./waf --run "scratc/wifi-lan-wifi-ledbat --simulationTime=35 --allowFlowFromCsmaNodes=true --allowFlowFromCsmaNodes=true"` </b>
 
   * Finally Updated the `readme.md` for example code  `wifi-lan-wifi-ledbat.cc` in the <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-LEDBAT-Graphs-Traces/WIFI-Lan-WIFI Toplogy/readme.md /</b> under `exhaustive_evaluation_ledbat` branch  here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/36e848029c5b4f862d6701226812d555a241ef97).
