@@ -162,7 +162,9 @@ Started working on the required topology listed in  [`planning_and_design_readme
   
   * Worked on the 6th topology i.e., Triangular Topology.
   
-  * Example was successfully implemented and monitor the flow depending on the input arguments.
+  * Example was successfully implemented and monitor the flow depending on the input arguments and were able to capture the pcap tracing files and monitor the flow depending on the input arguments.
+
+  * Animation file (.xml) is generated that can be visualized with the help of NetAnim tool.
   
   * Gnuplot files (.plt) are generated that can be used for visualizing here is the [[Commit link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/2497e9a6f66daf278dada407c94bc0e2a33aaf79).
   
