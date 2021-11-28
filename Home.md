@@ -141,9 +141,9 @@ Started working on the required topology listed in  [`planning_and_design_readme
     * First one without flow from  csma node and without presence of any other TCP Varient (other than TcpLedbat)
       * <b> `./waf --run "scratc/wifi-lan-wifi-ledbat --simulationTime=35"` </b>
     * Second one without flow from  csma node and with presence of TCP Varient (TcpNewReno)    
-      * <b>`./waf --run "scratc/wifi-lan-wifi-ledbat --simulationTime=35 --allowFlowFromCsmaNodes=true --allowFlowFromCsmaNodes=false"`</b>
+      * <b>`./waf --run "scratc/wifi-lan-wifi-ledbat --simulationTime=35 --allowFlowFromCsmaNodes=false --tcpCompetitiveVarient=TcpNewReno"`</b>
     * Third one with flow from  csma node and with presence of TCP Varient (TcpNewReno)   
-      * <b>`./waf --run "scratc/wifi-lan-wifi-ledbat --simulationTime=35 --allowFlowFromCsmaNodes=true --allowFlowFromCsmaNodes=true"` </b>
+      * <b>`./waf --run "scratc/wifi-lan-wifi-ledbat --simulationTime=35 --allowFlowFromCsmaNodes=true --tcpCompetitiveVarient=TcpNewReno"` </b>
 
   * Finally Updated the `readme.md` for example code  `wifi-lan-wifi-ledbat.cc` in the <b>3-TCP-LEDBAT_in_WiFi/scratch/TCP-LEDBAT-Graphs-Traces/WIFI-Lan-WIFI Toplogy/readme.md /</b> under `exhaustive_evaluation_ledbat` branch  here is the [[Commit Link]](https://github.com/Awanit512/3-TCP-LEDBAT_in_WiFi/commit/36e848029c5b4f862d6701226812d555a241ef97).
 
